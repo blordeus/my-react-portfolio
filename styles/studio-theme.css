@@ -1,71 +1,76 @@
-/* Original Bryan Lordeus brand colors, kept separate from layout styles.
-   Theme-neutral semantic tokens are consumed by studio.css. */
+/* Imagined by Bryan brand kit v1.5 (December 2026).
+   Brand values are separate from theme roles so the same design supports both modes. */
 .studio-page {
+  --brand-studio-black: #0b0c0e;
+  --brand-graphite-gray: #1f1f1f;
+  --brand-wire: #2a2d33;
   --brand-cream: #f4f0e8;
-  --brand-cream-tint: #faf9f6;
-  --brand-cream-accent: #eae4da;
+  --brand-graphite: #a3a3a8;
   --brand-slate: #435066;
-  --brand-slate-light: #5a6477;
-  --brand-slate-dark: #2c3747;
-  --brand-slate-accent: #56637b;
-  --brand-pine: #365349;
-  --brand-pine-tint: #597067;
-  --brand-pine-deep: #253d35;
-  --brand-pine-accent: #4b6a5e;
   --brand-ink: #2b3a42;
-  --brand-ink-light: #3f4f5b;
-  --brand-ink-accent: #364551;
+  --brand-pine: #365349;
   --brand-olive: #768079;
-  --brand-olive-tint: #a1a7a2;
-  --brand-olive-dark: #5a635d;
-  --brand-graphite: #1f1f1f;
-  --brand-graphite-mid: #2d2d2d;
-  --brand-graphite-black: #121212;
 
-  /* Light, the default. */
+  /* Light mode: white canvas, dark neutral text, slate series accent. */
   color-scheme: light;
   --paper: #ffffff;
-  --header-bg: #ffffff;
-  --panel: var(--brand-cream-accent);
-  --ink: var(--brand-ink);
-  --muted: var(--brand-olive-dark);
-  --accent: var(--brand-pine);
-  --line: #c7c5bc;
-  --dark-line: var(--brand-olive);
-  --placeholder-bg: #e3e4dc;
-  --placeholder-text: var(--brand-olive-dark);
-  --action-bg: var(--brand-pine);
-  --action-text: var(--brand-cream-tint);
-  --action-hover: var(--brand-slate);
-  --action-hover-text: var(--brand-cream-tint);
-  --feature-bg: var(--brand-pine);
-  --feature-text: var(--brand-cream-tint);
+  --header-bg: var(--paper);
+  --panel: var(--brand-cream);
+  --ink: var(--brand-studio-black);
+  --muted: #5e6269;
+  --accent: var(--brand-slate);
+  --line: #d3d4d6;
+  --dark-line: #858891;
+  --field-rule: var(--dark-line);
+  --placeholder-bg: var(--brand-cream);
+  --placeholder-text: var(--muted);
+  --action-bg: var(--brand-slate);
+  --action-text: var(--brand-cream);
+  --action-hover: var(--brand-ink);
+  --action-hover-text: var(--brand-cream);
+  --feature-bg: var(--brand-slate);
+  --feature-text: var(--brand-cream);
   --feature-muted: var(--brand-cream);
-  --feature-accent: #c5d0c7;
-  --feature-rule: var(--brand-olive-tint);
-  --image-shadow: #2b3a4220;
+  --feature-accent: var(--brand-cream);
+  --feature-rule: var(--brand-graphite);
+  --image-shadow: #0b0c0e26;
+}
+
+/* The web development section uses Pine Green as its own series accent. */
+.studio-page .work {
+  --accent: var(--brand-pine);
+  --action-bg: var(--brand-pine);
+  --action-hover: var(--brand-ink);
 }
 
 :root[data-color-mode="dark"] .studio-page {
   color-scheme: dark;
-  --paper: var(--brand-graphite);
-  --header-bg: var(--brand-graphite-black);
-  --panel: var(--brand-graphite-mid);
+  --paper: var(--brand-studio-black);
+  --header-bg: var(--brand-studio-black);
+  --panel: var(--brand-graphite-gray);
   --ink: var(--brand-cream);
-  --muted: #c4cbc5;
-  --accent: var(--brand-olive-tint);
-  --line: #515953;
-  --dark-line: var(--brand-olive);
-  --placeholder-bg: var(--brand-ink);
-  --placeholder-text: #c4cbc5;
-  --action-bg: var(--brand-olive-tint);
-  --action-text: var(--brand-graphite-black);
+  --muted: var(--brand-graphite);
+  /* Series colors are backgrounds, never low-contrast text on Studio Black. */
+  --accent: var(--brand-cream);
+  --line: var(--brand-wire);
+  --dark-line: var(--brand-wire);
+  --field-rule: #72767e;
+  --placeholder-bg: var(--brand-graphite-gray);
+  --placeholder-text: var(--brand-graphite);
+  --action-bg: var(--brand-slate);
+  --action-text: var(--brand-cream);
   --action-hover: var(--brand-cream);
-  --action-hover-text: var(--brand-graphite-black);
-  --feature-bg: var(--brand-pine-deep);
-  --feature-text: var(--brand-cream-tint);
+  --action-hover-text: var(--brand-studio-black);
+  --feature-bg: var(--brand-slate);
+  --feature-text: var(--brand-cream);
   --feature-muted: var(--brand-cream);
-  --feature-accent: var(--brand-olive-tint);
-  --feature-rule: var(--brand-olive);
-  --image-shadow: #00000035;
+  --feature-accent: var(--brand-cream);
+  --feature-rule: var(--brand-graphite);
+  --image-shadow: #00000052;
+}
+
+:root[data-color-mode="dark"] .studio-page .work {
+  --accent: var(--brand-cream);
+  --action-bg: var(--brand-pine);
+  --action-hover: var(--brand-cream);
 }

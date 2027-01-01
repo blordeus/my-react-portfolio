@@ -5,7 +5,7 @@ The homepage follows the approved studio design and still uses the existing Next
 - `pages/index.js` composes the homepage sections.
 - `components/studio/` contains the header, hero, portfolio, creative work, services, about, contact, footer and theme control.
 - `data/portfolio-updated.json` is the source of truth for homepage content. `data/studio-content.js` adapts legacy project and social fields for the components.
-- `styles/studio-theme.css` contains brand and theme tokens; `styles/studio.css` contains homepage-scoped layouts and responsive styles.
+- `styles/studio-theme.css` contains the December 2026 brand palette and light/dark tokens; `styles/studio.css` contains homepage-scoped layouts and responsive styles. Editorial headings use DM Serif Display, UI and body text use Geist, and metadata uses Geist Mono.
 - `public/assets/` contains the locally hosted fonts, brand mark, illustrative studio photographs, and optimized portfolio screenshots. Missing screenshots are shown as placeholders; past image URLs are retained in `originalImageSrc`.
 - Contact uses the visitor's email application, not a server-side submission.
 - The previous editor and hidden blog/resume routes remain separate from the redesign. Edit the canonical JSON directly for current homepage data until the legacy editor is reconciled.

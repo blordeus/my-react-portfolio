@@ -25,7 +25,8 @@ export default function Home() {
           <meta name="twitter:card" content="summary_large_image" />
           <link rel="icon" href="/assets/favicon.ico" />
           <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-          <link rel="preload" href="/assets/display.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+          <link rel="preload" href="/assets/dm-serif-display.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+          <link rel="preload" href="/assets/geist.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
           <link rel="preload" href="/assets/hero.webp" as="image" />
         </Head>
         <a className="skip-link" href="#main">Skip to content</a>

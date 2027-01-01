@@ -5,7 +5,7 @@ import StudioImage from "./StudioImage";
 export default function About() {
   return <section id="studio" className="section studio shell" aria-labelledby="studio-title">
     <div className="studio-title">
-      <h2 id="studio-title">I turn stories<br className="desktop-break" /> into digital<br className="desktop-break" /> experiences<span className="period">.</span></h2>
+      <h2 id="studio-title">I turn stories into digital experiences<span className="period">.</span></h2>
       {aboutContent[3] && <p className="studio-location">{aboutContent[3].replace(". ", ".\n")}</p>}
     </div>
     <div className="studio-info">
