@@ -110,7 +110,7 @@
         "Client Work"
       ],
       "results": "Redesigned website achieving 85% performance score (industry avg: 70%)",
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/broward-house.webp",
       "url": "https://www.browardhouse.org/",
       "sourceUrl": "https://www.browardhouse.org/",
       "showSource": false,
@@ -127,7 +127,7 @@
         "Client Work"
       ],
       "results": "Improved site speed by 40%, increasing client inquiries",
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/brookins-goldens.webp",
       "url": "https://brookinsgoldens.com/",
       "sourceUrl": "https://brookinsgoldens.com/",
       "showSource": false,
@@ -136,7 +136,7 @@
     {
       "id": "kanban-007",
       "title": "Kanban Task Management",
-      "description": "React | Next.js | Drag & Drop",
+      "description": "React | TypeScript | Vite",
       "category": "web-apps",
       "tags": [
         "React",
@@ -152,11 +152,11 @@
     {
       "id": "recipe-004",
       "title": "Healthy Recipe Finder",
-      "description": "React | Next.js | Recipe API",
+      "description": "React | Vite | Tailwind CSS",
       "category": "web-apps",
       "tags": [
         "React",
-        "API",
+        "Search",
         "Food"
       ],
       "imageSrc": "/assets/projects/recipe-004.webp",
@@ -191,7 +191,7 @@
         "Client Work"
       ],
       "results": "Managed website updates and created social content, growing online community",
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/riverside-church.webp",
       "url": "https://954church.com/",
       "sourceUrl": "https://954church.com/",
       "showSource": false,
@@ -200,12 +200,12 @@
     {
       "id": "blog-006",
       "title": "Personal Blog",
-      "description": "React | Next.js | MDX",
+      "description": "React | Next.js | Tailwind CSS",
       "category": "web-apps",
       "tags": [
         "React",
         "Blog",
-        "MDX"
+        "Next.js"
       ],
       "imageSrc": "/assets/projects/blog-006.webp",
       "url": "https://personal-blog-three-sandy.vercel.app/",
@@ -216,11 +216,11 @@
     {
       "id": "feedback-005",
       "title": "Product Feedback App",
-      "description": "React | Next.js | Full Stack",
+      "description": "React | Vite | Local Storage",
       "category": "web-apps",
       "tags": [
         "React",
-        "Full Stack",
+        "Local Storage",
         "Feedback"
       ],
       "imageSrc": "/assets/projects/feedback-005.webp",
@@ -232,11 +232,11 @@
     {
       "id": "bookmark-003",
       "title": "Bookmark Manager",
-      "description": "React | Next.js | Local Storage",
+      "description": "Next.js | Supabase | Full Stack",
       "category": "web-apps",
       "tags": [
-        "React",
-        "Browser Extension",
+        "Next.js",
+        "Full Stack",
         "Bookmarks"
       ],
       "imageSrc": "/assets/projects/bookmark-003.webp",
@@ -248,10 +248,10 @@
     {
       "id": "shortly-002",
       "title": "Shortly - URL Shortener",
-      "description": "React | Next.js | API Integration",
+      "description": "Vue | Vite | API Integration",
       "category": "web-apps",
       "tags": [
-        "React",
+        "Vue",
         "API",
         "URL Shortener"
       ],
@@ -264,11 +264,11 @@
     {
       "id": "myteam-001",
       "title": "myteam - Multi-Page Website",
-      "description": "React | Next.js | Tailwind CSS",
+      "description": "Vue | Vite | Tailwind CSS",
       "category": "web-apps",
       "tags": [
-        "React",
-        "Next.js",
+        "Vue",
+        "Vite",
         "Multi-page"
       ],
       "imageSrc": "/assets/projects/myteam-001.webp",
@@ -287,7 +287,7 @@
         "Web App",
         "Streaming"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/soul-system-streaming.webp",
       "url": "https://soul-system-streaming.vercel.app/",
       "sourceUrl": "https://github.com/blordeus/soul-system-streaming",
       "showSource": true,
@@ -303,7 +303,7 @@
         "Web App",
         "Tool"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/character-counter.webp",
       "url": "https://blordeus.github.io/character-counter-app/",
       "sourceUrl": "https://github.com/blordeus/character-counter-app",
       "showSource": true,
@@ -319,7 +319,7 @@
         "E-commerce",
         "Frontend"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/ecommerce-product-page.webp",
       "url": "https://blordeus.github.io/ecommerce-product-page/",
       "sourceUrl": "https://github.com/blordeus/ecommerce-product-page",
       "showSource": true,
@@ -335,7 +335,7 @@
         "Frontend",
         "Responsive"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/project-tracking.webp",
       "url": "https://blordeus.github.io/project-tracking-intro-component/",
       "sourceUrl": "https://github.com/blordeus/project-tracking-intro-component",
       "showSource": true,
@@ -351,7 +351,7 @@
         "Branding",
         "Design"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/creative-agency.webp",
       "url": "https://blordeus.github.io/creative-agency-site/",
       "sourceUrl": "https://github.com/blordeus/creative-agency-site",
       "showSource": true,
@@ -367,7 +367,7 @@
         "Dark Theme",
         "Responsive"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/fylo.webp",
       "url": "https://blordeus.github.io/fylo-dark-theme-landing-page/",
       "sourceUrl": "https://github.com/blordeus/fylo-dark-theme-landing-page",
       "showSource": true,
@@ -383,7 +383,7 @@
         "Minimal",
         "CSS"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/huddle.webp",
       "url": "https://blordeus.github.io/huddle-landing-page/",
       "sourceUrl": "https://github.com/blordeus/huddle-landing-page",
       "showSource": true,
@@ -399,7 +399,7 @@
         "Web App",
         "Productivity"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/to-do-app.webp",
       "url": "https://blordeus.github.io/to-do-app/",
       "sourceURL": "https://github.com/blordeus/to-do-app",
       "showSource": true,
@@ -415,7 +415,7 @@
         "Tool",
         "Security"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/password-generator.webp",
       "url": "https://blordeus.github.io/password-generator-app/",
       "sourceURL": "https://github.com/blordeus/password-generator-app",
       "showSource": true,
@@ -431,7 +431,7 @@
         "Form",
         "Frontend"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/newsletter-sign-up.webp",
       "url": "https://blordeus.github.io/newsletter-sign-up-with-success-message-main/",
       "sourceURL": "https://github.com/blordeus/newsletter-sign-up-with-success-message-main",
       "showSource": true,
@@ -447,7 +447,7 @@
         "Coming Soon",
         "Frontend"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/ping-coming-soon.webp",
       "url": "https://blordeus.github.io/ping-coming-soon-page-master/",
       "sourceURL": "https://github.com/blordeus/ping-coming-soon-page-master",
       "showSource": true,
@@ -463,7 +463,7 @@
         "UI Component",
         "Frontend"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/notifications-page.webp",
       "url": "https://blordeus.github.io/notifications-page-main/",
       "sourceURL": "https://github.com/blordeus/notifications-page-main",
       "showSource": true,
@@ -479,7 +479,7 @@
         "Data Visualization",
         "Frontend"
       ],
-      "imageSrc": "",
+      "imageSrc": "/assets/projects/expenses-chart.webp",
       "url": "https://blordeus.github.io/expenses-chart-component-main/",
       "sourceURL": "https://github.com/blordeus/expenses-chart-component-main",
       "showSource": true,
