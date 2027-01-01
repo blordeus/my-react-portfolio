@@ -1,0 +1,71 @@
+/* Original Bryan Lordeus brand colors, kept separate from layout styles.
+   Theme-neutral semantic tokens are consumed by studio.css. */
+.studio-page {
+  --brand-cream: #f4f0e8;
+  --brand-cream-tint: #faf9f6;
+  --brand-cream-accent: #eae4da;
+  --brand-slate: #435066;
+  --brand-slate-light: #5a6477;
+  --brand-slate-dark: #2c3747;
+  --brand-slate-accent: #56637b;
+  --brand-pine: #365349;
+  --brand-pine-tint: #597067;
+  --brand-pine-deep: #253d35;
+  --brand-pine-accent: #4b6a5e;
+  --brand-ink: #2b3a42;
+  --brand-ink-light: #3f4f5b;
+  --brand-ink-accent: #364551;
+  --brand-olive: #768079;
+  --brand-olive-tint: #a1a7a2;
+  --brand-olive-dark: #5a635d;
+  --brand-graphite: #1f1f1f;
+  --brand-graphite-mid: #2d2d2d;
+  --brand-graphite-black: #121212;
+
+  /* Light, the default. */
+  color-scheme: light;
+  --paper: #ffffff;
+  --header-bg: #ffffff;
+  --panel: var(--brand-cream-accent);
+  --ink: var(--brand-ink);
+  --muted: var(--brand-olive-dark);
+  --accent: var(--brand-pine);
+  --line: #c7c5bc;
+  --dark-line: var(--brand-olive);
+  --placeholder-bg: #e3e4dc;
+  --placeholder-text: var(--brand-olive-dark);
+  --action-bg: var(--brand-pine);
+  --action-text: var(--brand-cream-tint);
+  --action-hover: var(--brand-slate);
+  --action-hover-text: var(--brand-cream-tint);
+  --feature-bg: var(--brand-pine);
+  --feature-text: var(--brand-cream-tint);
+  --feature-muted: var(--brand-cream);
+  --feature-accent: #c5d0c7;
+  --feature-rule: var(--brand-olive-tint);
+  --image-shadow: #2b3a4220;
+}
+
+:root[data-color-mode="dark"] .studio-page {
+  color-scheme: dark;
+  --paper: var(--brand-graphite);
+  --header-bg: var(--brand-graphite-black);
+  --panel: var(--brand-graphite-mid);
+  --ink: var(--brand-cream);
+  --muted: #c4cbc5;
+  --accent: var(--brand-olive-tint);
+  --line: #515953;
+  --dark-line: var(--brand-olive);
+  --placeholder-bg: var(--brand-ink);
+  --placeholder-text: #c4cbc5;
+  --action-bg: var(--brand-olive-tint);
+  --action-text: var(--brand-graphite-black);
+  --action-hover: var(--brand-cream);
+  --action-hover-text: var(--brand-graphite-black);
+  --feature-bg: var(--brand-pine-deep);
+  --feature-text: var(--brand-cream-tint);
+  --feature-muted: var(--brand-cream);
+  --feature-accent: var(--brand-olive-tint);
+  --feature-rule: var(--brand-olive);
+  --image-shadow: #00000035;
+}
