@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useTheme } from "next-themes";
+import StudioIcon from "./StudioIcon";
 
 export default function ThemeToggle() {
   const { theme, setTheme } = useTheme();
@@ -10,7 +11,7 @@ export default function ThemeToggle() {
   return (
     <button type="button" className="theme-toggle" aria-label="Dark mode" title={label}
       aria-pressed={dark} onClick={() => setTheme(dark ? "light" : "dark")}>
-      <span className="theme-symbol" aria-hidden="true">{dark ? "☀" : "☾"}</span>
+      <StudioIcon name={dark ? "sun" : "moon"} className="theme-symbol" />
     </button>
   );
 }

@@ -491,7 +491,7 @@
       "id": "1",
       "title": "Web Development",
       "description": "React and Next.js sites that load fast and hold up on mobile; translating designs into fast, responsive web experiences.",
-      "icon": "/assets/service-web.webp",
+      "icon": "code",
       "tools": [
         "React",
         "Next.js",
@@ -502,7 +502,7 @@
       "id": "3",
       "title": "UI/UX Design",
       "description": "Transforming wireframes in Figma to interfaces that turn visitors into customers.",
-      "icon": "/assets/service-design.webp",
+      "icon": "layout",
       "tools": [
         "Figma",
         "Prototyping",
@@ -513,7 +513,7 @@
       "id": "2",
       "title": "Digital Marketing",
       "description": "Social calendars, email sequences, and campaign strategy for businesses in need of strategy and results.",
-      "icon": "/assets/service-marketing.webp",
+      "icon": "trend",
       "tools": [
         "Social Media",
         "Branding",

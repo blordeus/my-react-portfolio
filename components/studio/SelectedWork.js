@@ -2,6 +2,7 @@ import { useState } from "react";
 import { categories, projects } from "../../data/studio-content";
 import ProjectCard from "./ProjectCard";
 import Arrow from "./Arrow";
+import StudioIcon from "./StudioIcon";
 
 export default function SelectedWork() {
   const [filter, setFilter] = useState("all");
@@ -23,7 +24,7 @@ export default function SelectedWork() {
     <div className="project-grid">
       {displayed.map((project) => <ProjectCard key={project.id} project={project} />)}
     </div>
-    {matching.length > limit && <div className="work-more"><button type="button" onClick={() => setLimit((n) => n + 6)}>Show more projects <span aria-hidden="true">+</span></button></div>}
+    {matching.length > limit && <div className="work-more"><button type="button" onClick={() => setLimit((n) => n + 6)}>Show more projects <StudioIcon name="plus" className="more-symbol" /></button></div>}
     <p className="work-end"><a href="https://github.com/blordeus" target="_blank" rel="noopener noreferrer">Explore GitHub <Arrow diagonal /></a></p>
   </section>;
 }

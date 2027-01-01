@@ -3,6 +3,7 @@ import ThemeToggle from "./ThemeToggle";
 import { name } from "../../data/studio-content";
 import Arrow from "./Arrow";
 import StudioImage from "./StudioImage";
+import StudioIcon from "./StudioIcon";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -22,7 +23,7 @@ export default function Header() {
       <div className="header-controls">
         <ThemeToggle />
         <button type="button" className="menu-toggle" aria-expanded={open} aria-controls="site-navigation" onClick={() => setOpen(!open)}>
-          {open ? "Close" : "Menu"} <span aria-hidden="true">{open ? "−" : "+"}</span>
+          {open ? "Close" : "Menu"} <StudioIcon name={open ? "close" : "menu"} className="menu-symbol" />
         </button>
       </div>
     </div>
