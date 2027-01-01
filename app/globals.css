@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+
+/* Brand colors and fonts. Change a value here and it updates everywhere.
+   Each one becomes a Tailwind class: --color-pine -> bg-pine, text-pine. */
+@theme {
+  --color-cream: #f4f0e8;
+  --color-slate: #435066;
+  --color-pine: #365349;
+  --color-graphite: #1f1f1f;
+  --color-olive: #768079;
+  --color-olive-light: #a1a7a2;
+
+  --font-serif: 'DM Serif Display', Georgia, serif;
+  --font-sans: 'DM Sans Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-graphite);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  /* Keyboard focus ring. Uses the text color, so it shows on every background. */
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Shared by every section so the page edges line up. */
+@utility wrap {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+@utility section-title {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+}
+
+@utility text-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
+
+  &:hover {
+    text-decoration-thickness: 3px;
+  }
+}
+
+@utility button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.5rem 1.5rem;
+  border: 2px solid currentColor;
+  font-weight: 600;
+}
