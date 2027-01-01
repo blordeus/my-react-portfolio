@@ -46,7 +46,7 @@ export default function ProjectGallery({ projects, activeCategory }) {
             results={project.results}
             sourceURL={project.sourceURL || project.sourceUrl}
             showSource={project.showSource}
-            onClick={() => window.open(project.url)}
+            onClick={project.url ? () => window.open(project.url) : undefined}
           />
         ))}
       </div>
