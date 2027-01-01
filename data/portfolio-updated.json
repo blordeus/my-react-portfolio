@@ -16,19 +16,57 @@
     "Based in South Florida. Open to remote opportunities."
   ],
   "socials": [
-    { "id": "1", "title": "Github", "link": "https://github.com/blordeus" },
-    { "id": "2", "title": "LinkedIn", "link": "https://www.linkedin.com/in/bryanlordeus/"},
-    { "id": "3", "title": "Email", "link": "mailto:imaginedbybryan@gmail.com" },
-    { "id": "4", "title": "Carrd", "link": "https://bryanlordeus.carrd.co/" }
+    {
+      "id": "1",
+      "title": "GitHub",
+      "link": "https://github.com/blordeus"
+    },
+    {
+      "id": "2",
+      "title": "LinkedIn",
+      "link": "https://www.linkedin.com/in/bryanlordeus/"
+    },
+    {
+      "id": "3",
+      "title": "Email",
+      "link": "mailto:imaginedbybryan@gmail.com"
+    },
+    {
+      "id": "4",
+      "title": "Carrd",
+      "link": "https://bryanlordeus.carrd.co/"
+    },
+    {
+      "id": "5",
+      "title": "Instagram",
+      "link": "https://instagram.com/imaginedbybryan"
+    },
+    {
+      "id": "6",
+      "title": "Twitter",
+      "link": "https://twitter.com/bryancreates"
+    }
   ],
   "projectCategories": [
-    { "id": "all", "name": "All Projects" },
-    { "id": "web-apps", "name": "Web Applications" },
-    { "id": "client-sites", "name": "Client Websites" },
-    { "id": "landing-pages", "name": "Landing Pages" }
+    {
+      "id": "all",
+      "name": "All projects"
+    },
+    {
+      "id": "client-sites",
+      "name": "Client websites"
+    },
+    {
+      "id": "web-apps",
+      "name": "Web applications"
+    },
+    {
+      "id": "landing-pages",
+      "name": "Landing pages"
+    }
   ],
   "projects": [
-     {
+    {
       "id": "photosnap-009",
       "title": "Photosnap - Multi-Page Website",
       "description": "Next.js | TypeScript | Tailwind CSS",
@@ -38,12 +76,13 @@
         "Marketing Site",
         "Multi-page"
       ],
-      "imageSrc": "https://i.ibb.co/60BwDzcg/desktop-1440px.png",
+      "imageSrc": "/assets/projects/photosnap-009.webp",
       "url": "https://photosnap-multipage-website-swart.vercel.app",
       "sourceURL": "https://github.com/blordeus/photosnap-multipage-website",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/60BwDzcg/desktop-1440px.png"
     },
-     {
+    {
       "id": "linksharing-008",
       "title": "Link Sharing App",
       "description": "Next.js | Supabase | Full Stack",
@@ -54,12 +93,47 @@
         "Authentication"
       ],
       "results": "Full-stack app with user authentication, file uploads, and drag-and-drop UI",
-      "imageSrc": "https://i.ibb.co/W414vyR6/Fire-Shot-Capture-002-Create-Next-App-linksharing-app-five-vercel-app.png",
+      "imageSrc": "/assets/projects/linksharing-008.webp",
       "url": "https://linksharing-app-five.vercel.app",
       "sourceURL": "https://github.com/blordeus/linksharing-app",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/W414vyR6/Fire-Shot-Capture-002-Create-Next-App-linksharing-app-five-vercel-app.png"
     },
-     {
+    {
+      "id": "1-1",
+      "title": "Broward House",
+      "description": "WordPress",
+      "category": "client-sites",
+      "tags": [
+        "WordPress",
+        "Nonprofit",
+        "Client Work"
+      ],
+      "results": "Redesigned website achieving 85% performance score (industry avg: 70%)",
+      "imageSrc": "",
+      "url": "https://www.browardhouse.org/",
+      "sourceUrl": "https://www.browardhouse.org/",
+      "showSource": false,
+      "originalImageSrc": "https://images2.imgbox.com/83/54/V8DF6hzN_o.png"
+    },
+    {
+      "id": "1b",
+      "title": "Brookins Goldens",
+      "description": "Squarespace",
+      "category": "client-sites",
+      "tags": [
+        "Squarespace",
+        "Business",
+        "Client Work"
+      ],
+      "results": "Improved site speed by 40%, increasing client inquiries",
+      "imageSrc": "",
+      "url": "https://brookinsgoldens.com/",
+      "sourceUrl": "https://brookinsgoldens.com/",
+      "showSource": false,
+      "originalImageSrc": "https://images2.imgbox.com/94/c5/iYSRKmvG_o.png"
+    },
+    {
       "id": "kanban-007",
       "title": "Kanban Task Management",
       "description": "React | Next.js | Drag & Drop",
@@ -69,40 +143,11 @@
         "Kanban",
         "Project Management"
       ],
-      "imageSrc": "https://i.ibb.co/0jJ7dt9Y/desktop-1440px.png",
+      "imageSrc": "/assets/projects/kanban-007.webp",
       "url": "https://kanban-task-management-psi.vercel.app/",
       "sourceURL": "https://github.com/blordeus/kanban-task-management",
-      "showSource": true
-    },
-    {
-      "id": "blog-006",
-      "title": "Personal Blog",
-      "description": "React | Next.js | MDX",
-      "category": "web-apps",
-      "tags": [
-        "React",
-        "Blog",
-        "MDX"
-      ],
-      "imageSrc": "https://i.ibb.co/QFkDS6NM/desktop-1440px.png",
-      "url": "https://personal-blog-three-sandy.vercel.app/",
-      "sourceURL": "https://github.com/blordeus/personal-blog",
-      "showSource": true
-    },
-    {
-      "id": "feedback-005",
-      "title": "Product Feedback App",
-      "description": "React | Next.js | Full Stack",
-      "category": "web-apps",
-      "tags": [
-        "React",
-        "Full Stack",
-        "Feedback"
-      ],
-      "imageSrc": "https://i.ibb.co/B5c5gvsr/desktop-1440px.png",
-      "url": "https://product-feedback-app-drab-three.vercel.app/",
-      "sourceURL": "https://github.com/blordeus/product-feedback-app",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/0jJ7dt9Y/desktop-1440px.png"
     },
     {
       "id": "recipe-004",
@@ -114,10 +159,75 @@
         "API",
         "Food"
       ],
-      "imageSrc": "https://i.ibb.co/FkRFzY8J/desktop-1440px.png",
+      "imageSrc": "/assets/projects/recipe-004.webp",
       "url": "https://healthy-recipe-finder-delta.vercel.app/",
       "sourceURL": "https://github.com/blordeus/healthy-recipe-finder",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/FkRFzY8J/desktop-1440px.png"
+    },
+    {
+      "id": "1a",
+      "title": "CEDAR",
+      "description": "Wix",
+      "category": "client-sites",
+      "tags": [
+        "Wix",
+        "Education",
+        "Client Work"
+      ],
+      "results": "Led web redesign that improved user experience and site navigation",
+      "imageSrc": "",
+      "showSource": false,
+      "originalImageSrc": "https://images2.imgbox.com/7d/c0/vdXBlXcr_o.png"
+    },
+    {
+      "id": "1c",
+      "title": "Riverside Church",
+      "description": "WordPress",
+      "category": "client-sites",
+      "tags": [
+        "WordPress",
+        "Church",
+        "Client Work"
+      ],
+      "results": "Managed website updates and created social content, growing online community",
+      "imageSrc": "",
+      "url": "https://954church.com/",
+      "sourceUrl": "https://954church.com/",
+      "showSource": false,
+      "originalImageSrc": "https://images2.imgbox.com/db/b3/GuA70PnQ_o.png"
+    },
+    {
+      "id": "blog-006",
+      "title": "Personal Blog",
+      "description": "React | Next.js | MDX",
+      "category": "web-apps",
+      "tags": [
+        "React",
+        "Blog",
+        "MDX"
+      ],
+      "imageSrc": "/assets/projects/blog-006.webp",
+      "url": "https://personal-blog-three-sandy.vercel.app/",
+      "sourceURL": "https://github.com/blordeus/personal-blog",
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/QFkDS6NM/desktop-1440px.png"
+    },
+    {
+      "id": "feedback-005",
+      "title": "Product Feedback App",
+      "description": "React | Next.js | Full Stack",
+      "category": "web-apps",
+      "tags": [
+        "React",
+        "Full Stack",
+        "Feedback"
+      ],
+      "imageSrc": "/assets/projects/feedback-005.webp",
+      "url": "https://product-feedback-app-drab-three.vercel.app/",
+      "sourceURL": "https://github.com/blordeus/product-feedback-app",
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/B5c5gvsr/desktop-1440px.png"
     },
     {
       "id": "bookmark-003",
@@ -129,10 +239,11 @@
         "Browser Extension",
         "Bookmarks"
       ],
-      "imageSrc": "https://i.ibb.co/HLq2bfzF/desktop-1440px.png",
+      "imageSrc": "/assets/projects/bookmark-003.webp",
       "url": "https://bookmark-manager-cyan.vercel.app/",
       "sourceURL": "https://github.com/blordeus/bookmark-manager",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/HLq2bfzF/desktop-1440px.png"
     },
     {
       "id": "shortly-002",
@@ -144,10 +255,11 @@
         "API",
         "URL Shortener"
       ],
-      "imageSrc": "https://i.ibb.co/MDjvQKNt/desktop-1440px.png",
+      "imageSrc": "/assets/projects/shortly-002.webp",
       "url": "https://shortly-peach.vercel.app/",
       "sourceURL": "https://github.com/blordeus/shortly",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/MDjvQKNt/desktop-1440px.png"
     },
     {
       "id": "myteam-001",
@@ -159,216 +271,254 @@
         "Next.js",
         "Multi-page"
       ],
-      "imageSrc": "https://i.ibb.co/27L6b83W/desktop-1440px.png",
+      "imageSrc": "/assets/projects/myteam-001.webp",
       "url": "https://myteam-multipage-website-kappa.vercel.app/",
       "sourceURL": "https://github.com/blordeus/myteam-multipage-website",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://i.ibb.co/27L6b83W/desktop-1440px.png"
     },
     {
       "id": "1-1as4uiguifvukr3f321",
       "title": "Soul System Streaming",
       "description": "HTML | CSS | JavaScript | React",
       "category": "web-apps",
-      "tags": ["React", "Web App", "Streaming"],
-      "imageSrc": "https://images2.imgbox.com/09/c5/osct6gO4_o.png",
+      "tags": [
+        "React",
+        "Web App",
+        "Streaming"
+      ],
+      "imageSrc": "",
       "url": "https://soul-system-streaming.vercel.app/",
       "sourceUrl": "https://github.com/blordeus/soul-system-streaming",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/09/c5/osct6gO4_o.png"
     },
     {
       "id": "1-1as4r3f321",
       "title": "Character Counter App",
       "description": "HTML | CSS | JavaScript | React",
       "category": "web-apps",
-      "tags": ["React", "Web App", "Tool"],
-      "imageSrc": "https://images2.imgbox.com/06/98/UtvWOHtO_o.png",
+      "tags": [
+        "React",
+        "Web App",
+        "Tool"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/character-counter-app/",
       "sourceUrl": "https://github.com/blordeus/character-counter-app",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/06/98/UtvWOHtO_o.png"
     },
     {
       "id": "1-1joie121",
       "title": "E-commerce Product Page",
       "description": "HTML | CSS | JavaScript | React",
       "category": "web-apps",
-      "tags": ["React", "E-commerce", "Frontend"],
-      "imageSrc": "https://images2.imgbox.com/aa/4c/upcGMVsw_o.png",
+      "tags": [
+        "React",
+        "E-commerce",
+        "Frontend"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/ecommerce-product-page/",
       "sourceUrl": "https://github.com/blordeus/ecommerce-product-page",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/aa/4c/upcGMVsw_o.png"
     },
     {
       "id": "1-1as2e121",
       "title": "Project Tracking Landing Page",
       "description": "HTML | CSS | JavaScript",
       "category": "landing-pages",
-      "tags": ["Landing Page", "Frontend", "Responsive"],
-      "imageSrc": "https://images2.imgbox.com/82/04/1PSH6lFR_o.jpg",
+      "tags": [
+        "Landing Page",
+        "Frontend",
+        "Responsive"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/project-tracking-intro-component/",
       "sourceUrl": "https://github.com/blordeus/project-tracking-intro-component",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/82/04/1PSH6lFR_o.jpg"
     },
     {
       "id": "1-1asasafw",
       "title": "Creative Branding Landing Page",
       "description": "HTML | CSS | JavaScript",
       "category": "landing-pages",
-      "tags": ["Landing Page", "Branding", "Design"],
-      "imageSrc": "https://images2.imgbox.com/17/d6/SN4KkPml_o.png",
+      "tags": [
+        "Landing Page",
+        "Branding",
+        "Design"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/creative-agency-site/",
       "sourceUrl": "https://github.com/blordeus/creative-agency-site",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/17/d6/SN4KkPml_o.png"
     },
     {
       "id": "1-1324r242",
       "title": "Fylo Landing Page",
       "description": "HTML | CSS | JavaScript ",
       "category": "landing-pages",
-      "tags": ["Landing Page", "Dark Theme", "Responsive"],
-      "imageSrc": "https://images2.imgbox.com/77/d8/95cqM9Pg_o.png",
+      "tags": [
+        "Landing Page",
+        "Dark Theme",
+        "Responsive"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/fylo-dark-theme-landing-page/",
       "sourceUrl": "https://github.com/blordeus/fylo-dark-theme-landing-page",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/77/d8/95cqM9Pg_o.png"
     },
     {
       "id": "1-1gwagrew",
       "title": "Huddle Landing Page",
       "description": "HTML | CSS",
       "category": "landing-pages",
-      "tags": ["Landing Page", "Minimal", "CSS"],
-      "imageSrc": "https://images2.imgbox.com/c3/8c/mqqybyqC_o.png",
+      "tags": [
+        "Landing Page",
+        "Minimal",
+        "CSS"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/huddle-landing-page/",
       "sourceUrl": "https://github.com/blordeus/huddle-landing-page",
-      "showSource": true
-    },
-    {
-      "id": "1-1",
-      "title": "Broward House",
-      "description": "WordPress",
-      "category": "client-sites",
-      "tags": ["WordPress", "Nonprofit", "Client Work"],
-      "results": "Redesigned website achieving 85% performance score (industry avg: 70%)",
-      "imageSrc": "https://images2.imgbox.com/83/54/V8DF6hzN_o.png",
-      "url": "https://www.browardhouse.org/",
-      "sourceUrl": "https://www.browardhouse.org/",
-      "showSource": false
-    },
-    {
-      "id": "1a",
-      "title": "CEDAR",
-      "description": "Wix",
-      "category": "client-sites",
-      "tags": ["Wix", "Education", "Client Work"],
-      "results": "Led web redesign that improved user experience and site navigation",
-      "imageSrc": "https://images2.imgbox.com/7d/c0/vdXBlXcr_o.png",
-      "showSource": false
-    },
-    {
-      "id": "1b",
-      "title": "Brookins Goldens",
-      "description": "Squarespace",
-      "category": "client-sites",
-      "tags": ["Squarespace", "Business", "Client Work"],
-      "results": "Improved site speed by 40%, increasing client inquiries",
-      "imageSrc": "https://images2.imgbox.com/94/c5/iYSRKmvG_o.png",
-      "url": "https://brookinsgoldens.com/",
-      "sourceUrl": "https://brookinsgoldens.com/",
-      "showSource": false
-    },
-    {
-      "id": "1c",
-      "title": "Riverside Church",
-      "description": "WordPress",
-      "category": "client-sites",
-      "tags": ["WordPress", "Church", "Client Work"],
-      "results": "Managed website updates and created social content, growing online community",
-      "imageSrc": "https://images2.imgbox.com/db/b3/GuA70PnQ_o.png",
-      "url": "https://954church.com/",
-      "sourceUrl": "https://954church.com/",
-      "showSource": false
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/c3/8c/mqqybyqC_o.png"
     },
     {
       "id": "1",
       "title": "To-Do App",
       "description": "HTML | CSS | JavaScript | React",
       "category": "web-apps",
-      "tags": ["React", "Web App", "Productivity"],
-      "imageSrc": "https://images2.imgbox.com/9d/d5/IW6d2cLU_o.png",
+      "tags": [
+        "React",
+        "Web App",
+        "Productivity"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/to-do-app/",
       "sourceURL": "https://github.com/blordeus/to-do-app",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/9d/d5/IW6d2cLU_o.png"
     },
     {
       "id": "2",
       "title": "Password Generator",
       "description": "HTML | CSS | JavaScript ",
       "category": "web-apps",
-      "tags": ["JavaScript", "Tool", "Security"],
-      "imageSrc": "https://images2.imgbox.com/a8/62/KUPj8A5A_o.png",
+      "tags": [
+        "JavaScript",
+        "Tool",
+        "Security"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/password-generator-app/",
       "sourceURL": "https://github.com/blordeus/password-generator-app",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/a8/62/KUPj8A5A_o.png"
     },
     {
       "id": "3",
       "title": "Newsletter Sign-Up Form",
       "description": "HTML | CSS | JavaScript ",
       "category": "web-apps",
-      "tags": ["JavaScript", "Form", "Frontend"],
-      "imageSrc": "https://images2.imgbox.com/f9/12/LvyXK0oK_o.png",
+      "tags": [
+        "JavaScript",
+        "Form",
+        "Frontend"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/newsletter-sign-up-with-success-message-main/",
       "sourceURL": "https://github.com/blordeus/newsletter-sign-up-with-success-message-main",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/f9/12/LvyXK0oK_o.png"
     },
     {
       "id": "4",
       "title": "Ping Coming Soon Page",
       "description": "HTML | CSS | JavaScript ",
       "category": "landing-pages",
-      "tags": ["Landing Page", "Coming Soon", "Frontend"],
-      "imageSrc": "https://images2.imgbox.com/68/b8/dBUQZKoI_o.png",
+      "tags": [
+        "Landing Page",
+        "Coming Soon",
+        "Frontend"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/ping-coming-soon-page-master/",
       "sourceURL": "https://github.com/blordeus/ping-coming-soon-page-master",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/68/b8/dBUQZKoI_o.png"
     },
     {
       "id": "5",
       "title": "Notifications Page",
       "description": "HTML | CSS | JavaScript ",
       "category": "web-apps",
-      "tags": ["JavaScript", "UI Component", "Frontend"],
-      "imageSrc": "https://images2.imgbox.com/e3/30/GRC2po4K_o.png",
+      "tags": [
+        "JavaScript",
+        "UI Component",
+        "Frontend"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/notifications-page-main/",
       "sourceURL": "https://github.com/blordeus/notifications-page-main",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/e3/30/GRC2po4K_o.png"
     },
     {
       "id": "6",
       "title": "Expenses Chart",
       "description": "HTML | CSS | JavaScript",
       "category": "web-apps",
-      "tags": ["JavaScript", "Data Visualization", "Frontend"],
-      "imageSrc": "https://images2.imgbox.com/c4/ee/vi0eeTlu_o.png",
+      "tags": [
+        "JavaScript",
+        "Data Visualization",
+        "Frontend"
+      ],
+      "imageSrc": "",
       "url": "https://blordeus.github.io/expenses-chart-component-main/",
       "sourceURL": "https://github.com/blordeus/expenses-chart-component-main",
-      "showSource": true
+      "showSource": true,
+      "originalImageSrc": "https://images2.imgbox.com/c4/ee/vi0eeTlu_o.png"
     }
   ],
   "services": [
     {
       "id": "1",
-      "title": "Front-End Development",
-      "description": "React and Next.js sites that load fast and hold up on mobile. Marketing pages, full-stack apps, and the client portals in between."
-    },
-    {
-      "id": "2",
-      "title": "Digital Marketing",
-      "description": "Social calendars, email sequences, and campaign strategy for businesses that are in need of strategy and results."
+      "title": "Web Development",
+      "description": "React and Next.js sites that load fast and hold up on mobile; translating designs into fast, responsive web experiences.",
+      "icon": "code",
+      "tools": [
+        "React",
+        "Next.js",
+        "Tailwind"
+      ]
     },
     {
       "id": "3",
       "title": "UI/UX Design",
-      "description": "Wireframes in Figma converted into interfaces that turn visitors into customers."
+      "description": "Transforming wireframes in Figma to interfaces that turn visitors into customers.",
+      "icon": "layout",
+      "tools": [
+        "Figma",
+        "Prototyping",
+        "Design Systems"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Digital Marketing",
+      "description": "Social calendars, email sequences, and campaign strategy for businesses in need of strategy and results.",
+      "icon": "trend",
+      "tools": [
+        "Social Media",
+        "Branding",
+        "Strategy"
+      ]
     }
   ],
   "aboutpara": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
@@ -408,10 +558,30 @@
     "education": {
       "universityName": "University of South Florida",
       "universityDate": "2014-2016",
-      "universityPara": "English, with a concentration in Professional Writing, Rhetoric, and Technology" 
+      "universityPara": "English, with a concentration in Professional Writing, Rhetoric, and Technology"
     },
-    "languages": ["Javascript", "HTML5", "CSS", "React"],
-    "frameworks": ["React", "Bootstrap", "Vue", "Tailwindcss", "Chakra Ui"],
-    "others": ["Figma", "Sketch", "WordPress", "Squarespace", "Adobe Creative Suite", "Canva", "Wix", "Webflow"]
+    "languages": [
+      "Javascript",
+      "HTML5",
+      "CSS",
+      "React"
+    ],
+    "frameworks": [
+      "React",
+      "Bootstrap",
+      "Vue",
+      "Tailwindcss",
+      "Chakra Ui"
+    ],
+    "others": [
+      "Figma",
+      "Sketch",
+      "WordPress",
+      "Squarespace",
+      "Adobe Creative Suite",
+      "Canva",
+      "Wix",
+      "Webflow"
+    ]
   }
 }

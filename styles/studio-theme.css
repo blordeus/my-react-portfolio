@@ -1,0 +1,76 @@
+/* Imagined by Bryan brand kit v1.5 (December 2026).
+   Brand values are separate from theme roles so the same design supports both modes. */
+.studio-page {
+  --brand-studio-black: #0b0c0e;
+  --brand-graphite-gray: #1f1f1f;
+  --brand-wire: #2a2d33;
+  --brand-cream: #f4f0e8;
+  --brand-graphite: #a3a3a8;
+  --brand-slate: #435066;
+  --brand-ink: #2b3a42;
+  --brand-pine: #365349;
+  --brand-olive: #768079;
+
+  /* Light mode: white canvas, dark neutral text, slate series accent. */
+  color-scheme: light;
+  --paper: #ffffff;
+  --header-bg: var(--paper);
+  --panel: var(--brand-cream);
+  --ink: var(--brand-studio-black);
+  --muted: #5e6269;
+  --accent: var(--brand-slate);
+  --line: #d3d4d6;
+  --dark-line: #858891;
+  --field-rule: var(--dark-line);
+  --placeholder-bg: var(--brand-cream);
+  --placeholder-text: var(--muted);
+  --action-bg: var(--brand-slate);
+  --action-text: var(--brand-cream);
+  --action-hover: var(--brand-ink);
+  --action-hover-text: var(--brand-cream);
+  --feature-bg: var(--brand-slate);
+  --feature-text: var(--brand-cream);
+  --feature-muted: var(--brand-cream);
+  --feature-accent: var(--brand-cream);
+  --feature-rule: var(--brand-graphite);
+  --image-shadow: #0b0c0e26;
+}
+
+/* The web development section uses Pine Green as its own series accent. */
+.studio-page .work {
+  --accent: var(--brand-pine);
+  --action-bg: var(--brand-pine);
+  --action-hover: var(--brand-ink);
+}
+
+:root[data-color-mode="dark"] .studio-page {
+  color-scheme: dark;
+  --paper: var(--brand-studio-black);
+  --header-bg: var(--brand-studio-black);
+  --panel: var(--brand-graphite-gray);
+  --ink: var(--brand-cream);
+  --muted: var(--brand-graphite);
+  /* Series colors are backgrounds, never low-contrast text on Studio Black. */
+  --accent: var(--brand-cream);
+  --line: var(--brand-wire);
+  --dark-line: var(--brand-wire);
+  --field-rule: #72767e;
+  --placeholder-bg: var(--brand-graphite-gray);
+  --placeholder-text: var(--brand-graphite);
+  --action-bg: var(--brand-slate);
+  --action-text: var(--brand-cream);
+  --action-hover: var(--brand-cream);
+  --action-hover-text: var(--brand-studio-black);
+  --feature-bg: var(--brand-slate);
+  --feature-text: var(--brand-cream);
+  --feature-muted: var(--brand-cream);
+  --feature-accent: var(--brand-cream);
+  --feature-rule: var(--brand-graphite);
+  --image-shadow: #00000052;
+}
+
+:root[data-color-mode="dark"] .studio-page .work {
+  --accent: var(--brand-cream);
+  --action-bg: var(--brand-pine);
+  --action-hover: var(--brand-cream);
+}
